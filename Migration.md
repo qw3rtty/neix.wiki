@@ -8,7 +8,7 @@ If you want to migrate your existing feeds of an any program (which can export y
 2. Import it: `neix -i <path>`
 
 ## Migrate from newsboat
-If you already using newsboat and want to migrate or just try neix you can follow the steps below:
+If you already using newsboat and want to migrate or just try neix you can follow the steps below (you don't have to change the directory):
 1. Export your feeds `newsboat -e > export.opml`
-2. Import it: `neix -i <path>`
+2. Import it: `neix -i export.opml`
 
